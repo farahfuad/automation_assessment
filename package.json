@@ -1,0 +1,13 @@
+{
+  "name": "samosirgo-frontend-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cucumber and Playwright acceptance tests for SamosirGo navigation",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "playwright": "^1.65.2"
+  }
+}
