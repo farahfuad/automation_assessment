@@ -1,8 +1,8 @@
-# SamosirGo frontend navigation tests
+# SamosirGo frontend navigation tests - My first automation testing 
 
 This project uses Cucumber for Gherkin scenarios and Playwright for browser
 automation. The page object uses CSS selectors because the two home-page links
-do not have IDs; XPath is not needed for these elements.
+do not have IDs; XPath is not needed for these elements
 
 ## Run
 

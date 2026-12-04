@@ -11,7 +11,7 @@ const { HomePage } = require('../pages/home.page');
 setDefaultTimeout(30_000);
 
 Given('User is already at Home page', async function () {
-  this.browser = await chromium.launch({ headless: false });
+  this.browser = await chromium.launch({ headless: true });
   this.page = await this.browser.newPage({
     baseURL: process.env.BASE_URL || 'https://samosirgo.web.id',
   });
@@ -26,7 +26,8 @@ When('User click the “Browse all places” link', async function () {
 Then('System redirects the user to the Explore page', async function () {
   await this.page.waitForURL((url) => url.pathname === '/explore');
   assert.equal(new URL(this.page.url()).pathname, '/explore');
-  await this.browser.close();
+ //  await this.page.containsText('Verified & partial records from official Samosir sources').waitFor();
+  await this.browser.close();SSS
 });
 
 When('User click the “Open map” link', async function () {
